@@ -1,0 +1,317 @@
+{
+  "blogs": [
+    {
+      "name": "In the Pipeline",
+      "author": "Derek Lowe",
+      "role": "Medicinal Chemist & Columnist, Science",
+      "region": "global",
+      "category": "drug-discovery-chemistry",
+      "rssUrl": "https://www.science.org/blogs/pipeline/feed",
+      "siteUrl": "https://www.science.org/blogs/pipeline"
+    },
+    {
+      "name": "Ground Truths",
+      "author": "Eric Topol, MD",
+      "role": "Founder & Director, Scripps Research Translational Institute",
+      "region": "global",
+      "category": "ai-medicine-clinical",
+      "rssUrl": "https://erictopol.substack.com/feed",
+      "siteUrl": "https://erictopol.substack.com"
+    },
+    {
+      "name": "LifeSciVC",
+      "author": "Bruce Booth",
+      "role": "Partner, Atlas Venture",
+      "region": "global",
+      "category": "biotech-vc-policy",
+      "rssUrl": "https://lifescivc.com/feed/",
+      "siteUrl": "https://lifescivc.com"
+    },
+    {
+      "name": "Decoding Bio",
+      "author": "Decoding Bio Team",
+      "role": "TechBio & AI Drug Discovery Publication",
+      "region": "global",
+      "category": "techbio-ai-bio",
+      "rssUrl": "https://decodingbio.substack.com/feed",
+      "siteUrl": "https://decodingbio.substack.com"
+    },
+    {
+      "name": "Owl Posting",
+      "author": "Abhishaike Mahajan",
+      "role": "Biotech Researcher & Technical Writer",
+      "region": "global",
+      "category": "cell-gene-ai-bio",
+      "rssUrl": "https://www.owlposting.com/feed",
+      "siteUrl": "https://www.owlposting.com"
+    },
+    {
+      "name": "Asimov Press",
+      "author": "Asimov Press Editors",
+      "role": "Synthetic Biology & Bioengineering Journal",
+      "region": "global",
+      "category": "synthetic-biology",
+      "rssUrl": "https://www.asimov.press/feed",
+      "siteUrl": "https://www.asimov.press"
+    },
+    {
+      "name": "BowTiedBiotech",
+      "author": "BowTiedBiotech",
+      "role": "Biotech Science & Market Structure Analysts",
+      "region": "global",
+      "category": "biotech-markets",
+      "rssUrl": "https://bowtiedbiotech.substack.com/feed",
+      "siteUrl": "https://bowtiedbiotech.substack.com"
+    },
+    {
+      "name": "STAT News",
+      "author": "STAT Newsroom",
+      "role": "Biopharma, FDA & Clinical Journalism",
+      "region": "global",
+      "category": "biopharma-news",
+      "rssUrl": "https://www.statnews.com/feed/",
+      "siteUrl": "https://www.statnews.com"
+    },
+    {
+      "name": "Endpoints News",
+      "author": "Endpoints Newsroom",
+      "role": "Biopharma R&D, Deals & Regulatory Coverage",
+      "region": "global",
+      "category": "biopharma-deals",
+      "rssUrl": "https://endpts.com/feed/",
+      "siteUrl": "https://endpts.com"
+    },
+    {
+      "name": "BioPharma Dive",
+      "author": "BioPharma Dive Editors",
+      "role": "Clinical Readouts & Biopharma Industry Analysis",
+      "region": "global",
+      "category": "clinical-regulatory",
+      "rssUrl": "https://www.biopharmadive.com/feeds/news/",
+      "siteUrl": "https://www.biopharmadive.com"
+    },
+    {
+      "name": "Nature Biotechnology",
+      "author": "Nature Portfolio",
+      "role": "Peer-Reviewed Frontier Biotechnology Journal",
+      "region": "global",
+      "category": "peer-reviewed-journal",
+      "rssUrl": "https://www.nature.com/nbt.rss",
+      "siteUrl": "https://www.nature.com/nbt/"
+    },
+    {
+      "name": "Nature Reviews Drug Discovery",
+      "author": "Nature Portfolio",
+      "role": "Peer-Reviewed Drug Discovery & Modality Reviews",
+      "region": "global",
+      "category": "drug-discovery-journal",
+      "rssUrl": "https://www.nature.com/nrd.rss",
+      "siteUrl": "https://www.nature.com/nrd/"
+    },
+    {
+      "name": "GeneOnline 基因线上",
+      "author": "GeneOnline 编辑部",
+      "role": "华语生物医药、临床审批与生技产业媒体",
+      "region": "cn",
+      "category": "cn-biopharma-news",
+      "rssUrl": "https://geneonline.news/feed/",
+      "siteUrl": "https://geneonline.news"
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "The Readout Loud",
+      "hosts": "Adam Feuerstein, Allison DeAngelis & Elaine Chen (STAT)",
+      "region": "global",
+      "category": "clinical-biopharma-weekly",
+      "rssUrl": "https://feeds.megaphone.fm/thereadoutloud",
+      "url": "https://www.statnews.com/category/the-readout-loud/"
+    },
+    {
+      "name": "BioCentury This Week",
+      "hosts": "BioCentury Analysts",
+      "region": "global",
+      "category": "global-biotech-strategy",
+      "rssUrl": "https://rss.buzzsprout.com/1035190.rss",
+      "url": "https://www.biocentury.com/podcasts"
+    },
+    {
+      "name": "The Long Run",
+      "hosts": "Luke Timmerman",
+      "region": "global",
+      "category": "biotech-founders-ceos",
+      "rssUrl": "https://feeds.soundcloud.com/users/soundcloud:users:317770704/sounds.rss",
+      "url": "https://timmermanreport.com"
+    },
+    {
+      "name": "Biotech Hangout",
+      "hosts": "Daphne Zohar, Josh Schimmer, Brad Loncar & Tim Opler",
+      "region": "global",
+      "category": "biotech-markets-vc",
+      "rssUrl": "https://anchor.fm/s/55bdff38/podcast/rss",
+      "url": "https://www.biotechhangout.com"
+    },
+    {
+      "name": "Business of Biotech",
+      "hosts": "Ben Comer",
+      "region": "global",
+      "category": "biotech-operations",
+      "rssUrl": "https://rss.buzzsprout.com/1011661.rss",
+      "url": "https://www.bioprocessonline.com"
+    },
+    {
+      "name": "Raising Health",
+      "hosts": "a16z Bio + Health",
+      "region": "global",
+      "category": "techbio-ai-health",
+      "rssUrl": "https://feeds.simplecast.com/BXDamaKF",
+      "url": "https://a16z.com/podcasts/raising-health/"
+    },
+    {
+      "name": "The Peter Attia Drive",
+      "hosts": "Peter Attia, MD",
+      "region": "global",
+      "category": "translational-longevity",
+      "rssUrl": "https://rss.libsyn.com/shows/121729/destinations/713489.xml",
+      "url": "https://peterattiamd.com/podcast/"
+    },
+    {
+      "name": "天方烨谈",
+      "hosts": "尹烨（华大集团 CEO / 生命科学科普与前沿解读）",
+      "region": "cn",
+      "category": "cn-genomics-frontier",
+      "rssUrl": "https://www.ximalaya.com/album/3881168.xml",
+      "url": "https://www.ximalaya.com/album/3881168"
+    },
+    {
+      "name": "BTBA presents: 生技来一刻",
+      "hosts": "波士顿生物技术协会 (BTBA)",
+      "region": "cn",
+      "category": "cn-boston-biotech-scientists",
+      "rssUrl": "https://feed.podbean.com/tmrbiotechmoments/feed.xml",
+      "url": "https://tmrbiotechmoments.podbean.com"
+    },
+    {
+      "name": "病了才知道",
+      "hosts": "精拓生技（肿瘤精准医疗与临床专家对谈）",
+      "region": "cn",
+      "category": "cn-oncology-precision-med",
+      "rssUrl": "https://anchor.fm/s/105d5b7d0/podcast/rss",
+      "url": "https://podcasters.spotify.com/pod/show/cancerfree"
+    }
+  ],
+  "youtube": [
+    {
+      "name": "Broad Institute",
+      "host": "Broad Institute of MIT and Harvard",
+      "role": "Genomics, CRISPR, AI+Bio & Biomedical Research",
+      "region": "global",
+      "category": "genomics-ai-bio",
+      "channelId": "UCv4IbnP9j9RC_aZAs8wqdeQ",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCv4IbnP9j9RC_aZAs8wqdeQ",
+      "url": "https://www.youtube.com/@broadinstitute"
+    },
+    {
+      "name": "Institute for Protein Design",
+      "host": "UW Institute for Protein Design (David Baker Lab)",
+      "role": "De Novo Protein Design & Computational Biology",
+      "region": "global",
+      "category": "protein-design",
+      "channelId": "UCBkuiMC1rIybuTcyMK-jWKw",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBkuiMC1rIybuTcyMK-jWKw",
+      "url": "https://www.youtube.com/@UWproteindesign"
+    },
+    {
+      "name": "BiotechTV",
+      "host": "Brad Loncar",
+      "role": "Biotech CEO, R&D & Investor Video Interviews",
+      "region": "global",
+      "category": "biotech-interviews",
+      "channelId": "UCXsj03GfvHysDi9r6008Bgw",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXsj03GfvHysDi9r6008Bgw",
+      "url": "https://www.youtube.com/@BiotechTV"
+    },
+    {
+      "name": "STAT News",
+      "host": "STAT Newsroom",
+      "role": "FDA, Pharma & Clinical Science Video Reports",
+      "region": "global",
+      "category": "biopharma-video",
+      "channelId": "UC89FjSf9AT1O2qw6vxrrxDQ",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC89FjSf9AT1O2qw6vxrrxDQ",
+      "url": "https://www.youtube.com/@STATNews"
+    },
+    {
+      "name": "Peter Attia MD",
+      "host": "Peter Attia, MD",
+      "role": "Clinical Evidence, Longevity & Translational Medicine",
+      "region": "global",
+      "category": "clinical-longevity",
+      "channelId": "UC8kGsMa0LygSX9nkBcBH1Sg",
+      "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
+      "url": "https://www.youtube.com/@PeterAttiaMD"
+    }
+  ],
+  "x_accounts": [
+    {
+      "name": "Derek Lowe",
+      "handle": "dereklowe",
+      "role": "Medicinal Chemist & Author of Science In the Pipeline",
+      "region": "global"
+    },
+    {
+      "name": "Eric Topol",
+      "handle": "EricTopol",
+      "role": "Founder & Director, Scripps Research Translational Institute",
+      "region": "global"
+    },
+    {
+      "name": "Bruce Booth",
+      "handle": "LifeSciVC",
+      "role": "Partner at Atlas Venture & Author of LifeSciVC",
+      "region": "global"
+    },
+    {
+      "name": "Luke Timmerman",
+      "handle": "ldtimmerman",
+      "role": "Biotech Journalist & Host of The Long Run",
+      "region": "global"
+    },
+    {
+      "name": "Adam Feuerstein",
+      "handle": "adamfeuerstein",
+      "role": "Senior Biotech Writer, STAT News",
+      "region": "global"
+    },
+    {
+      "name": "Brad Loncar",
+      "handle": "bradloncar",
+      "role": "Biotech Investor & Founder of BiotechTV",
+      "region": "global"
+    },
+    {
+      "name": "Daphne Zohar",
+      "handle": "daphnezohar",
+      "role": "Biotech Founder & Co-host of Biotech Hangout",
+      "region": "global"
+    },
+    {
+      "name": "Vijay Pande",
+      "handle": "vijaypande",
+      "role": "Bio + Health Investor & Computational Biochemist",
+      "region": "global"
+    },
+    {
+      "name": "Alex Zhavoronkov",
+      "handle": "biogerontology",
+      "role": "Founder & CEO, Insilico Medicine",
+      "region": "global"
+    },
+    {
+      "name": "Peter Attia",
+      "handle": "PeterAttiaMD",
+      "role": "Physician & Host of The Drive",
+      "region": "global"
+    }
+  ]
+}
