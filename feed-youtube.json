@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:42:16.066Z",
+  "generatedAt": "2027-01-02T02:40:05.720Z",
   "lookbackDays": 14,
   "youtube": [
     {
@@ -9,11 +9,11 @@
       "role": "Biotech CEO, R&D & Investor Video Interviews",
       "region": "global",
       "category": "biotech-interviews",
-      "videoId": "jYEW-1cBdqQ",
-      "title": "2026 was a big year for biotech in the UK.",
-      "url": "https://www.youtube.com/shorts/jYEW-1cBdqQ",
-      "publishedAt": "2026-12-31T16:59:58.000Z",
-      "description": ""
+      "videoId": "cB1kPitdXk0",
+      "title": "Happy Holidays: Amy Brown recounts 12 things that defined biotech’s year",
+      "url": "https://www.youtube.com/shorts/cB1kPitdXk0",
+      "publishedAt": "2026-12-23T12:26:41.000Z",
+      "description": "𝐇𝐚𝐩𝐩𝐲 𝐇𝐨𝐥𝐢𝐝𝐚𝐲𝐬: Amy Brown recounts 12 things that defined biotech’s year."
     },
     {
       "source": "youtube",
@@ -22,38 +22,15 @@
       "role": "Biotech CEO, R&D & Investor Video Interviews",
       "region": "global",
       "category": "biotech-interviews",
-      "videoId": "260xP53KG00",
-      "title": "Thanks to Matt Gline and Roivant for Off-Target Effects on BiotechTV in 2026!",
-      "url": "https://www.youtube.com/shorts/260xP53KG00",
-      "publishedAt": "2026-12-31T15:40:01.000Z",
-      "description": ""
-    },
-    {
-      "source": "youtube",
-      "name": "Broad Institute",
-      "host": "Broad Institute of MIT and Harvard",
-      "role": "Genomics, CRISPR, AI+Bio & Biomedical Research",
-      "region": "global",
-      "category": "genomics-ai-bio",
-      "videoId": "-dAjVs7cqXU",
-      "title": "Metabolic Liver Disease ML Comp: Lecture 1, Part C - Biology",
-      "url": "https://www.youtube.com/watch?v=-dAjVs7cqXU",
-      "publishedAt": "2026-12-22T01:40:57.000Z",
-      "description": "The Metabolic Liver Disease Machine Learning Competition is hosted by the Eric and Wendy Schmidt Center in collaboration with the Novo Nordisk Foundation Center for Genomic Mechanisms of Disease, Broad Diabetes Initiative, Massachusetts General Hospital, and CrunchDAO. \n\nLearn more and join at broad.io/MLC-2026 -- the competition runs from December 2026 - July 2027.\n\nThis lecture series will give you the necessary biology background, along with technology and data details, to participate in the challenge.\n\nCopyright Broad Institute, 2026. All rights reserved."
-    },
-    {
-      "source": "youtube",
-      "name": "Broad Institute",
-      "host": "Broad Institute of MIT and Harvard",
-      "role": "Genomics, CRISPR, AI+Bio & Biomedical Research",
-      "region": "global",
-      "category": "genomics-ai-bio",
-      "videoId": "Csdai5CRbhM",
-      "title": "Metabolic Liver Disease ML Comp: Lecture 1, Part B - Biology",
-      "url": "https://www.youtube.com/watch?v=Csdai5CRbhM",
-      "publishedAt": "2026-12-22T01:40:57.000Z",
-      "description": "The Metabolic Liver Disease Machine Learning Competition is hosted by the Eric and Wendy Schmidt Center in collaboration with the Novo Nordisk Foundation Center for Genomic Mechanisms of Disease, Broad Diabetes Initiative, Massachusetts General Hospital, and CrunchDAO. \n\nLearn more and join at broad.io/MLC-2026 -- the competition runs from December 2026 - July 2027.\n\nThis lecture series will give you the necessary biology background, along with technology and data details, to participate in the challenge.\n\nCopyright Broad Institute, 2026. All rights reserved."
+      "videoId": "seek5lnLHzI",
+      "title": "Week in Review: Week of December 14 | BiotechTV",
+      "url": "https://www.youtube.com/shorts/seek5lnLHzI",
+      "publishedAt": "2026-12-19T16:44:31.000Z",
+      "description": "𝐖𝐞𝐞𝐤 𝐢𝐧 𝐑𝐞𝐯𝐢𝐞𝐰: While Moderna’s bladder cancer news dominated the headlines, other biotechs had a volatile week."
     }
   ],
-  "errors": []
+  "errors": [
+    "Broad Institute: HTTP 503 Service Unavailable",
+    "Peter Attia MD: HTTP 503 Service Unavailable"
+  ]
 }

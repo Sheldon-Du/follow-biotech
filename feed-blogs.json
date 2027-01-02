@@ -1,45 +1,19 @@
 {
-  "generatedAt": "2027-01-01T02:42:16.066Z",
+  "generatedAt": "2027-01-02T02:40:05.720Z",
   "lookbackDays": 14,
   "blogs": [
     {
       "source": "blog",
-      "name": "BowTiedBiotech",
-      "author": "BowTiedBiotech",
-      "role": "Biotech Science & Market Structure Analysts",
-      "region": "global",
-      "category": "biotech-markets",
-      "id": "https://bowtiedbiotech.substack.com/p/the-race-to-human-biology-ep-1160",
-      "title": "The Race to Human Biology | Ep. 1160",
-      "url": "https://bowtiedbiotech.substack.com/p/the-race-to-human-biology-ep-1160",
-      "publishedAt": "2026-12-31T16:30:49.000Z",
-      "content": "Hello Avatar!\nToday’s commentary, as always on Thursday, focuses on the general market update. This week confirmed the playbook. Biotech can rally and capital can return quickly, but funding is flowing to companies with clean catalysts and tight execution. Secondaries continue to dominate the financing landscape, while IPO activity remains scarce. Investors are rewarding near-term proof and punishing duration risk. In this environment, cost of capital shapes trial design, and clock discipline matters as much as mechanism.\nWe are now publishing 7x per week according to the following cadence:\nMondays : Stocks\n\nTuesdays: Biotech\n\nWednesdays: Podcast\n\nThursdays: Markets\n\nFridays: News\n\nSaturdays: Podcast\n\nSundays: Strategy\n\nWe are also publishing unique content on X - be sure to follow up if you are not already @BowTiedBiotech . And to check-out the archive of our work on X you can find it on our website at: BowtiedBiotech.subtack.com/x-articles .\nSUBSCRIBE TO PODCAST HERE: \nPlease help spread the work by subscribing and hitting the share button if you are enjoying content! \nSubscribe now \nLots to cover this week, let's get started!\n\nMacro Update \nOne of the more overlooked developments heading into 2027 is the changing financial architecture of the AI boom. What began as an infrastructure expansion largely funded by Big Tech’s enormous cash flows has increasingly become a debt-financed arms race. AI-related debt issuance exceeded $500 billion by early December, with major cloud providers more than doubling their bond issuance compared to 2025. Meanwhile, widening credit spreads suggest investors are becoming increasingly skeptical about the economics of these investments and the timeline for generating meaningful returns.\nWhy should biotech investors care? Both industries require substantial upfront capital with uncertain future returns. While emerging biotechs predominantly rely on equity financing, they are ultimately exposed to the same broader liquidity environment. As hundreds of billions of dollars flow toward AI infrastructure, competition for capital intensifies. Higher borrowing costs and deteriorating risk appetite could translate into compressed biotech valuations, more punitive equity offerings, and increasingly selective institutional investment.\n\nThis creates an interesting dynamic heading into 2027. Biotechs with limited cash runways may find themselves increasingly dependent on favorable clinical readouts to access capital, while well-capitalized companies have the flexibility to withstand prolonged market volatility. The environment could also strengthen the negotiating position of large pharmaceutical companies as financially constrained biotechs pursue licensing agreements, partnerships, or outright acquisitions.\nThe potential silver lining is a rotation out of increasingly crowded AI investments and into overlooked sectors such as biotech. However, there is an important distinction between a sector-specific rotation and a broader contraction in risk appetite. The former could provide a meaningful tailwind for biotech; the latter could exacerbate existing financing pressures. Ultimately, the availability and cost of capital may prove just as consequential for biotech valuations in 2027 as the underlying clinical science.\nIntroduction \nThis week, we examine an overlooked shift in the economics of biotechnology following the FDA's recent announcement to modernize clinical development. As China continues to gain ground in p..."
-    },
-    {
-      "source": "blog",
-      "name": "Endpoints News",
-      "author": "Endpoints Newsroom",
-      "role": "Biopharma R&D, Deals & Regulatory Coverage",
-      "region": "global",
-      "category": "biopharma-deals",
-      "id": "https://endpoints.news/?p=604060",
-      "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
-      "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
-      "publishedAt": "2026-12-31T15:54:51.000Z",
-      "content": "Seres Therapeutics' 15-year journey of transforming poop into treatments, beginning in the labs of Flagship Pioneering, could be reaching its conclusion.\n\nThe Cambridge, MA-based biotech said on the penultimate day of ..."
-    },
-    {
-      "source": "blog",
-      "name": "Endpoints News",
-      "author": "Endpoints Newsroom",
-      "role": "Biopharma R&D, Deals & Regulatory Coverage",
-      "region": "global",
-      "category": "biopharma-deals",
-      "id": "https://endpoints.news/?p=604049",
-      "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
-      "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
-      "publishedAt": "2026-12-31T14:12:16.000Z",
-      "content": "Eli Lilly is cutting the price of its obesity shot Zepbound — the biggest-selling obesity drug in existence — by $100 for the first two months, a move that could curb sales of Novo’s box-fresh rival medicine ..."
+      "name": "GeneOnline 基因线上",
+      "author": "GeneOnline 编辑部",
+      "role": "华语生物医药、临床审批与生技产业媒体",
+      "region": "cn",
+      "category": "cn-biopharma-news",
+      "id": "https://geneonline.news/%E8%97%A5%E8%8F%AF%E8%97%A5-6446-%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%B7%B2%E5%90%91%E7%BE%8E%E5%9C%8Bfda%E7%94%B3%E8%AB%8B%E9%80%B2%E8%A1%8Cpd-1-il-2v%E9%9B%99%E7%89%B9%E7%95%B0%E6%80%A7%E6%8A%97/",
+      "title": "藥華藥 (6446)  \n本公司已向美國FDA申請進行PD-1-IL-2v雙特異性抗體\n融合蛋白PEC3001用於治療末期實體腫瘤患者之第一期臨床\n試驗（IND）",
+      "url": "https://geneonline.news/%E8%97%A5%E8%8F%AF%E8%97%A5-6446-%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%B7%B2%E5%90%91%E7%BE%8E%E5%9C%8Bfda%E7%94%B3%E8%AB%8B%E9%80%B2%E8%A1%8Cpd-1-il-2v%E9%9B%99%E7%89%B9%E7%95%B0%E6%80%A7%E6%8A%97/",
+      "publishedAt": "2027-01-01T12:38:22.000Z",
+      "content": "序號：1 發言日期：116/01/01 發言時間：20:30:09 發言人：林國鐘 發言人職稱：執行長 發言人\n\nRead More"
     },
     {
       "source": "blog",
@@ -48,24 +22,11 @@
       "role": "华语生物医药、临床审批与生技产业媒体",
       "region": "cn",
       "category": "cn-biopharma-news",
-      "id": "https://geneonline.news/%E7%BD%95%E8%A6%8B%E8%BF%91%E8%A6%AA%E9%80%9A%E5%A9%9A%E5%AE%B6%E6%97%8F%E7%97%85%E4%BE%8B%E6%8F%AD%E7%A4%BA%E5%A4%9A%E9%87%8D%E6%84%9F%E5%AE%98%E9%9A%9C%E7%A4%99%E7%9A%84%E9%81%BA%E5%82%B3%E6%A9%9F/",
-      "title": "罕見近親通婚家族病例揭示多重感官障礙的遺傳機制與臨床挑戰",
-      "url": "https://geneonline.news/%E7%BD%95%E8%A6%8B%E8%BF%91%E8%A6%AA%E9%80%9A%E5%A9%9A%E5%AE%B6%E6%97%8F%E7%97%85%E4%BE%8B%E6%8F%AD%E7%A4%BA%E5%A4%9A%E9%87%8D%E6%84%9F%E5%AE%98%E9%9A%9C%E7%A4%99%E7%9A%84%E9%81%BA%E5%82%B3%E6%A9%9F/",
-      "publishedAt": "2026-12-31T14:00:03.000Z",
-      "content": "醫學界近期發表一項罕見病例報告，針對一個來自北高加索地區的卡拉恰伊-巴爾卡爾（Karachay–Balkar）\n\nRead More"
-    },
-    {
-      "source": "blog",
-      "name": "GeneOnline 基因线上",
-      "author": "GeneOnline 编辑部",
-      "role": "华语生物医药、临床审批与生技产业媒体",
-      "region": "cn",
-      "category": "cn-biopharma-news",
-      "id": "https://geneonline.news/%E5%A4%A9%E8%89%AF-4127-%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%9B%A0%E6%9C%89%E9%87%8D%E5%A4%A7%E8%A8%8A%E6%81%AF%E5%BE%85%E5%85%AC%E5%B8%83%EF%BC%8C%E7%B6%93%E6%AB%83%E8%B2%B7%E4%B8%AD%E5%BF%83-2/",
-      "title": "天良 (4127)  \n本公司因有重大訊息待公布，經櫃買中心同意\n自116年01月04日起暫停交易",
-      "url": "https://geneonline.news/%E5%A4%A9%E8%89%AF-4127-%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%9B%A0%E6%9C%89%E9%87%8D%E5%A4%A7%E8%A8%8A%E6%81%AF%E5%BE%85%E5%85%AC%E5%B8%83%EF%BC%8C%E7%B6%93%E6%AB%83%E8%B2%B7%E4%B8%AD%E5%BF%83-2/",
-      "publishedAt": "2026-12-31T10:18:18.000Z",
-      "content": "序號：1 發言日期：115/12/31 發言時間：18:12:39 發言人：沈耀祖 發言人職稱：公司治理主管 \n\nRead More"
+      "id": "https://geneonline.news/chamosyn%E5%B1%8F%E9%9A%9C%E8%BB%9F%E8%86%8F%E6%9B%B4%E6%96%B0%E7%94%A2%E5%93%81%E8%B3%87%E8%A8%8A%E5%BC%B7%E8%AA%BF%E7%84%A1%E9%98%B2%E8%85%90%E5%8A%91%E9%85%8D%E6%96%B9%E6%8F%90%E5%8D%87%E8%87%A8/",
+      "title": "CHAMOSYN屏障軟膏更新產品資訊強調無防腐劑配方提升臨床照護安全性",
+      "url": "https://geneonline.news/chamosyn%E5%B1%8F%E9%9A%9C%E8%BB%9F%E8%86%8F%E6%9B%B4%E6%96%B0%E7%94%A2%E5%93%81%E8%B3%87%E8%A8%8A%E5%BC%B7%E8%AA%BF%E7%84%A1%E9%98%B2%E8%85%90%E5%8A%91%E9%85%8D%E6%96%B9%E6%8F%90%E5%8D%87%E8%87%A8/",
+      "publishedAt": "2027-01-01T04:01:58.000Z",
+      "content": "根據美國國家醫學圖書館（National Library of Medicine, NLM）旗下 DailyM\n\nRead More"
     },
     {
       "source": "blog",
@@ -74,11 +35,11 @@
       "role": "Biopharma, FDA & Clinical Journalism",
       "region": "global",
       "category": "biopharma-news",
-      "id": "https://www.statnews.com/?p=1566015",
-      "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
-      "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+      "id": "https://www.statnews.com/?p=1566364",
+      "title": "STAT+: The top medical advances of 2026",
+      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
       "publishedAt": "2026-12-31T09:30:00.000Z",
-      "content": "A baby is being born — but instead of the head coming out first, feet dangle from the mother’s body.\n\nIt’s a dummy model, but the sight is jarring. In real life, most obstetricians would panic.\n\nBut it’s no big deal for Beth Hardiman, who believes she is the last hospital-based doctor in the Boston area to welcome pregnant women with breech, or “head-up,” babies, trying to give birth without cesarean section surgery.\nContinue to STAT+ to read the full story..."
+      "content": "By any measure, 2026 was a banner year for medical innovation. \n\nIt was not, as some commentators have argued, the best year in the war against cancer in recent memory — 2001 (the approval of Gleevec ) and 2014 (the approval of Keytruda ) were better — but it ranks. And it saw the highest number of new drug approvals ever, which, while not a perfect measure of innovation, is a valuable yardstick. So here is a look back at the highlights, pharmaceutical and not, from this illustrious annum.\n\nMy credentials: I’ve covered medical innovation for almost three decades, and I believe I’ll care about each of these advances 10 years from now.\nContinue to STAT+ to read the full story..."
     },
     {
       "source": "blog",
@@ -87,24 +48,37 @@
       "role": "Biopharma, FDA & Clinical Journalism",
       "region": "global",
       "category": "biopharma-news",
-      "id": "https://www.statnews.com/?p=1563774",
-      "title": "Opinion: The most-read First Opinions of 2026",
-      "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
+      "id": "https://www.statnews.com/?p=1565151",
+      "title": "3 trends to watch in trust in science",
+      "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
       "publishedAt": "2026-12-31T09:30:00.000Z",
-      "content": "In mid-October, it became clear which First Opinion would be the most read of 2026. In an essay for STAT, Theranos whistleblower Tyler Shultz described the surreal experience of watching “You Can See Everything,” Nathan Fielder’s documentary about Elizabeth Holmes. At one point, Shultz writes, “my wife had to squeeze my arm to prevent me from jumping out of my seat in the theater.” Each weekend since the film’s release, STAT has seen a spike in traffic to Shultz’s piece, as those who have seen the movie search for insight on what they just experienced.\n\nThe most read free and STAT+ First Opinions are widely varied in topic. In front of the paywall, readers were drawn to strong essays about the political moment, but also first-person experiences on starting medical school at 69 (still floored by that one), losing a husband to suicide, and psychedelics. Behind the paywall, essays about China dominated. Other popular STAT+ First Opinions looked at what comes next for research and for our troubled health care delivery system.\nRead the rest..."
+      "content": "Since the Covid-19 pandemic, the scientific enterprise has become increasingly preoccupied with the question of how to rebuild trust. Organizations like the National Academies of Sciences, Engineering, and Medicine and the World Health Organization have started initiatives to explore this question, as have foundations and advocacy groups. Trump administration officials insist, too, that one of their lodestars is rebuilding trust in America’s public health organizations.\n\nThe effort is needed. The United States remains more divided on trust issues than peer nations, and Americans’ complicated relationship with “trusting the science” manifests in many things, from whether parents vaccinate their children to which french fries they prefer. \nRead the rest..."
     },
     {
       "source": "blog",
-      "name": "BowTiedBiotech",
-      "author": "BowTiedBiotech",
-      "role": "Biotech Science & Market Structure Analysts",
+      "name": "Endpoints News",
+      "author": "Endpoints Newsroom",
+      "role": "Biopharma R&D, Deals & Regulatory Coverage",
       "region": "global",
-      "category": "biotech-markets",
-      "id": "https://bowtiedbiotech.substack.com/p/biotech-market-dynamics-and-therapeutic",
-      "title": "Biotech Market Dynamics and Therapeutic Innovations | Ep. 1157",
-      "url": "https://bowtiedbiotech.substack.com/p/biotech-market-dynamics-and-therapeutic",
-      "publishedAt": "2026-12-27T19:30:17.000Z",
-      "content": "Hello Avatar! Welcome to the BowtiedBiotech podcast, where science meets business! If you're fascinated by breakthrough biotech, bold innovations, and the business behind the science, you're in the right place. Each week, we dive into the world of biotech with fresh insights, sharp analysis, and the stories that are shaping the future of health. Whether you’re an industry insider, an investor, or just biotech-curious, we’ve got something for you.\nWe are now publishing 7x per week according to the following cadence:\nMondays : Stocks\n\nTuesdays: Biotech\n\nWednesdays: Podcast\n\nThursdays: Markets\n\nFridays: News\n\nSaturdays: Podcast\n\nSundays: Strategy\n\nWe are also publishing unique content on X - be sure to follow up if you are not already @BowTiedBiotech . And to check-out the archive of our work on X you can find it on our website at: BowtiedBiotech.subtack.com/x-articles .\nSUBSCRIBE TO PODCAST HERE: \nPlease help spread the work by subscribing and hitting the share button if you are enjoying content! \nSubscribe now \n\nThis week on BowTiedBiotech, we break down Gilead’s nearly $8 billion bet on multiple myeloma and whether its newly approved cell therapy can challenge Carvykti. We explore Compass Pathways’ potentially historic FDA decision for psychedelic medicine, AstraZeneca’s $374 million setback, and the company’s shifting priorities across oncology and RNA therapeutics. We also examine Cullinan’s neurological safety scare and what it could mean for the future of autoimmune treatments, Pfizer’s growing interest in molecular glues, and mounting antitrust scrutiny surrounding biosimilar competition. Finally, we discuss the FDA’s push to modernize clinical trials, another leadership departure, and what biotech investors should be watching as the sector heads into 2027 with nearly 30% in annual gains.\n📣🎙️ TODAY’S PODCAST:\n[02:00] Biotech’s Rally Raises Expectations\n[03:14] Gilead’s $8 Billion Gamble\n[05:55] AstraZeneca’s $374 Million Setback\n[08:22] Cullinan’s Neurological Safety Scare\n[10:16] AstraZeneca Abandons Bispecific Cancer Therapy\n[11:13] Betting Millions on Inhaled RNA\n[12:21] Pfizer Bets on Molecular Glues\n[14:25] Compass Pathways’ Psychedelic Approval Hurdles\n[16:23] FDA Modernization Meets Leadership Turnover\n[17:47] Italian Regulators Target Pharma Giants\nThanks for reading BowTiedBiotech! Please help us grow our audience - sharing is caring!\nCONCLUSION \nWe hope you are enjoying our first leap into the podcast world! Instead of waiting until everything is perfect, we’re diving in and will continue improving as we go. Feel free to send us your suggestions, feedback, or constructive criticism—we’d love to hear from you!\nAs a reminder, if looking to go deeper into the topics we cover check out our website BowTiedBiotech.com , or DM us on twitter , or email us: bowtiedbiotech@gmail.com \nABOUT BOWTIEDBIOTECH \nAs a reminder, the purpose of the BowTiedBiotech substack is two-fold. Primarily, we aim to provide our scientist audience the tools to build a biotech company and ultimately translate their ideas into medicines for patients. Secondarily, biotech investors may find this substack useful as we will be providing weekly market updates of the public AND private markets as well as heavily leveraging current financing events as teaching examples.\nDISCLAIMER \nNone of this is to be deemed legal or financial advice of any kind. All updates are sourced from publicly available disclosures. Insights are *opinions* written by an anonymous car..."
+      "category": "biopharma-deals",
+      "id": "https://endpoints.news/?p=603965",
+      "title": "Former HHS spokesperson calls Trump administration 'a joke'",
+      "url": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
+      "publishedAt": "2026-12-28T18:00:22.000Z",
+      "content": "Andrew Nixon, a former spokesperson for President Donald Trump’s health department, went scorched earth in a series of tweets over the weekend criticizing current senior officials.\n\nAt the center of his frustrations is Stefanie Spear ..."
+    },
+    {
+      "source": "blog",
+      "name": "Endpoints News",
+      "author": "Endpoints Newsroom",
+      "role": "Biopharma R&D, Deals & Regulatory Coverage",
+      "region": "global",
+      "category": "biopharma-deals",
+      "id": "https://endpoints.news/?p=603956",
+      "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+      "url": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+      "publishedAt": "2026-12-24T11:42:29.000Z",
+      "content": "Ionis Pharmaceuticals has spelled out the terms on which it is walking away from Wainua, the gene-silencing rare disease drug it developed and sold together with AstraZeneca, and which suffered a nasty clinical trial failure ..."
     },
     {
       "source": "blog",
@@ -113,11 +87,11 @@
       "role": "Clinical Readouts & Biopharma Industry Analysis",
       "region": "global",
       "category": "clinical-regulatory",
-      "id": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
-      "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
-      "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
-      "publishedAt": "2026-12-23T12:42:00.000Z",
-      "content": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials."
+      "id": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+      "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+      "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+      "publishedAt": "2026-12-22T17:20:00.000Z",
+      "content": "After analyzing new early-stage data, analysts are torn about the future prospects for a myotonic dystrophy type 1 therapy that faces competition from an array of other developers."
     },
     {
       "source": "blog",
@@ -126,38 +100,16 @@
       "role": "Clinical Readouts & Biopharma Industry Analysis",
       "region": "global",
       "category": "clinical-regulatory",
-      "id": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
-      "title": "AstraZeneca axes bispecific cancer drug in research setback",
-      "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
-      "publishedAt": "2026-12-22T21:16:00.000Z",
-      "content": "The British drugmaker&rsquo;s decision to shelve volrustomig &mdash; once projected as a future blockbuster &mdash; amplifies pressure on the company&rsquo;s other investments in next-generation cancer therapies, analysts said.&nbsp;"
-    },
-    {
-      "source": "blog",
-      "name": "In the Pipeline",
-      "author": "Derek Lowe",
-      "role": "Medicinal Chemist & Columnist, Science",
-      "region": "global",
-      "category": "drug-discovery-chemistry",
-      "id": "https://www.science.org/content/blog-post/claude-conjectures-and-real-world-biology",
-      "title": "The Claude Conjectures and the Real World of Biology",
-      "url": "https://www.science.org/content/blog-post/claude-conjectures-and-real-world-biology",
-      "publishedAt": "2026-12-21T10:42:10.000Z",
-      "content": "Let’s talk about Anthropic’s “ Claude Conjectures ”; everyone else seems to be . There are over 250 of these, and as you’ll see paging through them, the overarching theme of “Genome Gazing” is well warranted. It’s clear that Anthropic has turned their systems loose on as many publicly available genomic databases as they’ve been able to reach. There are some non-genome based conjectures in there, but they are far outnumbered by the sequence-driven ones. That makes a lot of sense, considering the strong points of the AI/ML systems involved: data analysis and pattern-matching on a grand scale. Huge sequence databases are just the playground to turn them loose on, and if the biology of health and disease consisted of just sequence variations we’d all be in great shape. But that’s not the world we live in, which brings up another thought. \n\nAs others have noted, the very existence of this conjecture list points out the differences between biology and the other areas that Claude and similar AIs have made such strides in (coding and mathematics, to pick the marquee examples). Actually, mathematics is surely up there because of its affinity to being a computer-language problem all its own. Mathematical proofs can be checked for logical consistency (which is certainly a key attribute, although not the only key attribute) by presenting them as a program written in the Lean language, which itself is based on the underpinnings of mathematical logic. If such a program complies (that is, the Lean compiler does not throw an error message at you), then it is considered by the great majority of mathematicians to be logically consistent. At this point you get into some really tough questions: I am not qualified to tell you, for example, whether all programs that are provable in Lean are provable in ZFC set theory which at this point is considered by most to be the real underpinnings of mathematics. The two are not completely equivalent, but I’m not the guy to ask about these issues. But the way that mathematical logic can be converted into a programming language gives the AI systems a real foothold, no doubt about it. \n\nBiology is not like that . Not one tiny bit. You might imagine otherwise when presented with a few terabytes of sequencing or proteomics data, but many people have been deceived that way. I believe that the Anthropic folks are smart enough not to make that mistake, and I also think that they are smart enough to know the strengths of their technology and how to make it look the most impressive. To which I respond: So this is all you’ve got? A couple of hundred curiosity-shop anomalies of nucleotide and protein sequencing, scattered across species? It’s a hell of a long way from proving the Riemann Hypothesis, that’s for sure. \n\nIt’s not that all the things they’ve found - may have found - are necessarily trivial. But many of them are, and they really do seem to be everything that Anthropic could sweep into their digital dustpan. There are no overarching themes and no grand conclusions. The field is often pretty short on those, to be sure, but it seems pretty clear that Claude is not going to zip in and “solve” biology, no matter what people might be predicting. Nothing gets solved in biology (or chemistry) without work at the bench. These sciences tend to have extremely stubborn real-world aspects that you cannot shortcut or simulate. \n\nYou’ll note that Anthropic presents these conjectures as things that biologists can go out and work on t..."
-    },
-    {
-      "source": "blog",
-      "name": "In the Pipeline",
-      "author": "Derek Lowe",
-      "role": "Medicinal Chemist & Columnist, Science",
-      "region": "global",
-      "category": "drug-discovery-chemistry",
-      "id": "https://www.science.org/content/blog-post/weirdness-interface",
-      "title": "Weirdness At the Interface",
-      "url": "https://www.science.org/content/blog-post/weirdness-interface",
-      "publishedAt": "2026-12-18T11:10:38.000Z",
-      "content": "I have an interview in Nature Reviews Drug Discovery on (nearly) 25 years of “In the Pipeline”, which   is a bit early (the actual anniversary comes in January). But readers might find it of interest, if you’re not getting your fill of me airing out my opinions. I won’t reprise the interview here, though. But one of the things I mentioned was this, which I’ve brought up on this site from time to time:\n\nI’ve thought a lot about what I would think of an issue of J. Med. Chem. or JACS from 2026 if I were to see it in 2002. I think the biggest scientific change is that we have gotten so much better at analysing and understanding things on the very small scale. By that I don’t mean just our ability to do analytical chemistry or proteomics on extremely small samples, although Lord knows that’s been a big effect. But rather that you now see so many papers looking at exactly what seems to be happening at a reaction surface. What’s really going on at the surface of a palladium hydrogenation catalyst? \n\nThis recent paper is an example of what I mean; you just wouldn’t have seen one like this back at the start of my career, because we (mostly) didn’t have the technology to do it. It’s from Valery Fokin and Jahan Dawlaty at USC and their groups, and it’s looking at the phenomenon of rate changes in the interfacial zone. There are a lot of leading references in the paper, because there have been plenty of studies on this, but it’s safe to say that this is nowhere near a settled topic. Air/liquid interfaces, water/organic ones, air/surface and liquid/surface - all of these zones are quite different from the bulk media around them, and they’re different in different ways. Solvation behavior changes, conformational manifolds change, local concentrations change, and these of course kick all sorts of microscopic rate constants around all over the place. \n\nIn this case, the team is looking at the copper-catalyzed azide/alkyne reaction (Fokin’s specialty for many years), and in this case they’re looking at surface-bound organoazide species, held as monolayers up at the solvent/air boundary. Meanwhile the copper catalyst(s) and the azide are floating around down there in the bulk solution, and the situation up at the interface is monitored by infrared reflection spectroscopy. And what they find is pretty complicated. \n\nOne big effect is that the initial reaction rate for the transformation is 10x to 30x faster than it is in the bulk solution. And what’s more, these interface rates change a great deal depending on the solvent composition. They investigated this over a range of ethylene glycol/water mixtures, and at below 40% (volume/volume) ethylene glycol or above about 65% the interfacial reaction rate is very low indeed. But as you go up from 40% to about 63% EG, the rate increases greatly, peaking and then dropping off the cliff as you increase the proportion. Meanwhile the bulk rate of reaction hardly changes at all. To put it lightly, the reasons for this non-monotonic behavior are not immediately apparent. It’s not something that just moves along with (say) viscosity of the solution, because that does change smoothly. \n\nThe authors haven’t been able to resolve what’s going on yet. There are clearly changes in free energy barriers and concentrations around this interface, and there may also be different catalytic copper species involved up there too as the solvent proportions change. You could have different copper compounds forming, in different aggre..."
+      "id": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+      "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
+      "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+      "publishedAt": "2026-12-22T17:06:00.000Z",
+      "content": "Secured through a nearly $8 billion buyout, Zenddmya has faced recent doubts about its ability to compete with Carvykti, the top-selling therapy in its class."
     }
   ],
-  "errors": []
+  "errors": [
+    "Ground Truths: HTTP 403 Forbidden",
+    "Decoding Bio: HTTP 403 Forbidden",
+    "BowTiedBiotech: HTTP 403 Forbidden"
+  ]
 }
